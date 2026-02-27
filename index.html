@@ -1,0 +1,115 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>3.5D Solar Odyssey | Full 8 Orbit Voyage</title>
+    <link rel="stylesheet" href="index.css">
+</head>
+<body>
+
+    <div id="cursor"></div>
+    <div id="overlay"><button id="start-btn">ENGAGE MISSION</button></div>
+    <div class="stars-bg"></div>
+
+    <nav id="navbar">
+        <a href="#overview">System</a>
+        <a href="#mercury">Mercury</a>
+        <a href="#venus">Venus</a>
+        <a href="#earth">Earth</a>
+        <a href="#mars">Mars</a>
+        <a href="#jupiter">Jupiter</a>
+        <a href="#saturn">Saturn</a>
+        <a href="#uranus">Uranus</a>
+        <a href="#neptune">Neptune</a>
+        <a href="#archive" class="archive-nav">Archive</a>
+    </nav>
+
+    <header class="hero">
+        <h1>ODYSSEY</h1>
+        <p>THE FULL 8-PLANET EXPEDITION</p>
+    </header>
+
+    <section class="system-overview" id="overview">
+        <div class="sun-center"></div>
+        <div class="orbit" style="width: 140px; height: 140px; animation-duration: 4s;"><div class="mini-planet" style="background: #A5A5A5; left: -3px; width: 6px; height: 6px;"></div></div>
+        <div class="orbit" style="width: 200px; height: 200px; animation-duration: 8s;"><div class="mini-planet" style="background: #E3BB76; left: -5px; width: 10px; height: 10px;"></div></div>
+        <div class="orbit" style="width: 280px; height: 280px; animation-duration: 12s;"><div class="mini-planet" style="background: #2271B3; left: -5px; width: 11px; height: 11px;"></div></div>
+        <div class="orbit" style="width: 360px; height: 360px; animation-duration: 16s;"><div class="mini-planet" style="background: #E27B58; left: -4px; width: 8px; height: 8px;"></div></div>
+        <div class="orbit" style="width: 480px; height: 480px; animation-duration: 25s;"><div class="mini-planet" style="background: #D39C7E; left: -12px; width: 24px; height: 24px;"></div></div>
+        <div class="orbit" style="width: 600px; height: 600px; animation-duration: 35s;"><div class="mini-planet" style="background: #C5AB6E; left: -10px; width: 20px; height: 20px;"></div></div>
+        <div class="orbit" style="width: 720px; height: 720px; animation-duration: 50s;"><div class="mini-planet" style="background: #B5E3E3; left: -8px; width: 16px; height: 16px;"></div></div>
+        <div class="orbit" style="width: 840px; height: 840px; animation-duration: 70s;"><div class="mini-planet" style="background: #6081FF; left: -8px; width: 16px; height: 16px;"></div></div>
+    </section>
+
+    <main>
+        <section class="planet-section" id="mercury">
+            <div class="planet-viewport"><div class="planet-ball mercury-tex"></div></div>
+            <div class="planet-info"><h2>Mercury</h2><p>The swift messenger. A sun-scorched world of iron, Mercury is the smallest planet and closest to our star.</p></div>
+        </section>
+
+        <section class="planet-section" id="venus">
+            <div class="planet-viewport"><div class="planet-ball venus-tex"></div></div>
+            <div class="planet-info"><h2>Venus</h2><p>Earth's toxic twin. Hidden under thick clouds of sulfuric acid, Venus is the hottest planet in the system.</p></div>
+        </section>
+
+        <section class="planet-section" id="earth">
+            <div class="planet-viewport"><div class="planet-ball earth-tex"></div></div>
+            <div class="planet-info"><h2>Earth</h2><p>The blue oasis. Our home is the only known world to support life, protected by a perfect atmosphere.</p></div>
+        </section>
+
+        <section class="planet-section" id="mars">
+            <div class="planet-viewport"><div class="planet-ball mars-tex"></div></div>
+            <div class="planet-info"><h2>Mars</h2><p>The red frontier. A cold, desert world where humanity looks to build its second home.</p></div>
+        </section>
+
+        <section class="planet-section" id="jupiter">
+            <div class="planet-viewport"><div class="planet-ball jupiter-tex"></div></div>
+            <div class="planet-info"><h2>Jupiter</h2><p>The King of Giants. A massive gas world with a storm—the Great Red Spot—that has raged for centuries.</p></div>
+        </section>
+
+        <section class="planet-section" id="saturn">
+            <div class="planet-viewport">
+                <div class="rings"></div>
+                <div class="planet-ball saturn-tex"></div>
+            </div>
+            <div class="planet-info"><h2>Saturn</h2><p>The ringed jewel. Adorned with a spectacular system of icy rings, Saturn is a gas giant light enough to float on water.</p></div>
+        </section>
+
+        <section class="planet-section" id="uranus">
+            <div class="planet-viewport"><div class="planet-ball uranus-tex"></div></div>
+            <div class="planet-info"><h2>Uranus</h2><p>The sideways giant. An ice giant that rotates on its side, likely due to a massive collision billions of years ago.</p></div>
+        </section>
+
+        <section class="planet-section" id="neptune">
+            <div class="planet-viewport"><div class="planet-ball neptune-tex"></div></div>
+            <div class="planet-info"><h2>Neptune</h2><p>The wind-whipped sentinel. The most distant planet, a dark ice giant where supersonic winds drive storms.</p></div>
+        </section>
+
+        <section class="finale-section" id="archive">
+            <h2 class="archive-title">DEEP SPACE ARCHIVE</h2>
+            <p class="mission-status">MISSION LOG COMPLETE</p>
+
+            <div class="data-grid">
+                <div class="data-card"><span class="stat-val">8</span><span class="stat-label">PLANETS VISITED</span></div>
+                <div class="data-card"><span class="stat-val">4.5B</span><span class="stat-label">KM FROM SUN</span></div>
+                <div class="data-card"><span class="stat-val">2026</span><span class="stat-label">VOYAGE YEAR</span></div>
+            </div>
+
+            <div class="reflection-box">
+                <h3>TRANSMISSION END</h3>
+                <p>"Somewhere, something incredible is waiting to be known."</p>
+                <span class="control-label">— MISSION CONTROL</span>
+            </div>
+
+            <button onclick="window.scrollTo({top: 0, behavior: 'smooth'})" class="relaunch-btn">RE-LAUNCH MISSION</button>
+
+            <footer class="main-footer">&copy; 2026 SOLAR ODYSSEY | CORE ENGINE 3.5D</footer>
+        </section>
+    </main>
+
+    <audio id="bgm" loop src="https://www.soundhelix.com/examples/mp3/SoundHelix-Song-8.mp3"></audio>
+
+    <script src="index.js"></script>
+</body>
+</html>
